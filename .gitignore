@@ -1,0 +1,8 @@
+/node_modules
+.worktrees/
+*.zip
+.DS_Store
+.wxt/
+.output/
+.env.local
+.env.*.local
