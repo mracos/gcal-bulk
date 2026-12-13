@@ -6,6 +6,12 @@ undo it if it was not what you wanted.
 
 Unofficial; not affiliated with Google.
 
+| Select                                               | Preview                                                  | Color, tinted live                             |
+| ---------------------------------------------------- | -------------------------------------------------------- | ---------------------------------------------- |
+| ![Four events selected](docs/screenshots/select.png) | ![Moving them a day later](docs/screenshots/preview.png) | ![Picking a color](docs/screenshots/color.png) |
+
+Screenshots from a demo calendar, not a real account.
+
 ## Using it
 
 - In Google Calendar, **Option+click** events or tasks to select them
